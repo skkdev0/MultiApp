@@ -1,2 +1,2 @@
 https://api.github.com/repos/skkdev0/MultiApp/contents/programs
-https://api.github.com/repos/skkdev0/MultiApp/contents/SingleApps
+https://api.github.com/repos/skkdev0/MultiApp/contents/Utils
